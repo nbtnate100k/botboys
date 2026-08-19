@@ -6,7 +6,7 @@ ENV PYTHONUNBUFFERED=1
 
 # Install deps here (same pins as requirements.txt) so Railway/Docker builds
 # succeed even if requirements.txt was not committed or Root Directory omits it.
-COPY bot.py ./
+COPY ./bot.py ./
 RUN mkdir -p assets data \
     && pip install --no-cache-dir \
         "python-telegram-bot>=21.6" \
